@@ -16,4 +16,4 @@ Most of the code is private. The sites are live.
 
 Happy to swap notes on [LinkedIn](https://www.linkedin.com/in/scotcarl123).
 
-And when the work gets too serious, there's a castle to defend. <sub>[keep it fun](https://github.com/Daily-lesson/FinalFrontier)</sub>
+And when the work gets too serious, there's a castle to defend. <sub>[keep it fun](https://finalfrontier.scoty65.workers.dev/)</sub>
